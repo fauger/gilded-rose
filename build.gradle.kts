@@ -23,6 +23,6 @@ tasks.test {
 	}
 }
 
-tasks.withType<KotlinCompile>().configureEach {
-	kotlinOptions.jvmTarget = "17"
+kotlin {
+	jvmToolchain(21)
 }
