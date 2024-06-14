@@ -1,4 +1,5 @@
-This is the source code and slides for the [Gilded Rose Refactoring Kata talk](https://kotlinconf.com/speakers/9aa1160b-ce4f-4992-a1ad-b6da7d62c033).
+This is the source code and slides for the [Gilded Rose Refactoring Kata talk at KotlinConf 2023](https://www.youtube.com/watch?v=AxxNHKCldzA)
+and its variations.
 
 ### Links
 - Gilded Rose Refactoring Kata — https://github.com/emilybache/GildedRose-Refactoring-Kata
@@ -9,7 +10,6 @@ This is the source code and slides for the [Gilded Rose Refactoring Kata talk](h
 - Software Design: Tidy First? — https://tidyfirst.substack.com
 - Duncan McGregor on YouTube — https://www.youtube.com/@RefactoringDuncan
 - Duncan McGregor: How to Refactor Using the Open-Closed Principle — https://www.youtube.com/watch?v=sUhGbdnNil4
-- Dmitry on YouTube — https://www.youtube.com/@DmitryKandalov
 - Dmitry's blog — https://dmitrykandalov.com
 
 
