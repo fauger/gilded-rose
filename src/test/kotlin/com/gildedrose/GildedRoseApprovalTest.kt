@@ -3,7 +3,7 @@ package com.gildedrose
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test
 
-class GildedRoseRegression {
+class GildedRoseApprovalTest {
     @Test fun `updates over 100 days`() {
         log("OMGHAI!")
 
