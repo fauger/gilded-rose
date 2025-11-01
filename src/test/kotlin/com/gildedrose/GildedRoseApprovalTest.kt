@@ -29,7 +29,7 @@ class GildedRoseApprovalTest {
                 log(item)
             }
             log()
-            gildedRose.updateQuality()
+            gildedRose.update()
         }
 
         assertEquals(expectedOutput, output)
